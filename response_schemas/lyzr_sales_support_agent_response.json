@@ -1,0 +1,54 @@
+{
+  "agent_name": "Lyzr Sales Support Agent",
+  "agent_id": "698c4646c5ee53a2ef38a2d1",
+  "agent_purpose": "Sales support assistant that answers questions about Lyzr.ai using knowledge base and web search",
+  "description": "Answers questions about Lyzr.ai products and services using knowledge base and web search capabilities",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "answer": "string",
+        "sources": "string",
+        "related_topics": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "summary": "Unable to provide a sample response directly.",
+      "data": {
+        "answer": "Could you please specify what kind of information or topic you would like a sample response for? I can assist with Lyzr's products, API documentation, customer testimonials, and more.",
+        "sources": "N/A",
+        "related_topics": "Lyzr products, API integration, customer success stories"
+      }
+    },
+    "metadata": {
+      "agent_name": "Lyzr Sales Support Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "summary": "Unable to provide a sample response directly.",
+      "data": {
+        "answer": "Could you please specify what kind of information or topic you would like a sample response for? I can assist with Lyzr's products, API documentation, customer testimonials, and more.",
+        "sources": "N/A",
+        "related_topics": "Lyzr products, API integration, customer success stories"
+      }
+    },
+    "metadata": {
+      "agent_name": "Lyzr Sales Support Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T09:06:54.033642",
+  "test_message_used": "Hello, provide a sample response"
+}
